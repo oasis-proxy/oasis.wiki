@@ -10,13 +10,13 @@ Oasis 是一款现代、高性能的浏览器扩展，旨在通过高级路由�
 
 通过我们的详细指南探索 Oasis 的功能和配置选项：
 
-- [**代理节点与 PAC 配置**](docs/zh/guides/PROXY_TYPES.md) - 了解代理服务器、代理组（故障转移）和 PAC 脚本。
-- [**自动策略与路由**](docs/zh/guides/AUTO_POLICY.md) - 如何使用通配符、正则表达式和规则集路由流量。
-- [**临时规则**](docs/zh/guides/TEMPORARY_RULES.md) - 管理会话级规则并将其“转正”为持久规则。
-- [**监控与分析**](docs/zh/guides/MONITORING.md) - 实时请求监控、匹配调试和 IP 标签。
-- [**交互功能**](docs/zh/guides/INTERACTIVE.md) - 使用弹出页面、侧边栏、快速添加和右键菜单。
-- [**扩展配置**](docs/zh/guides/EXTENSION_CONFIG.md) - 主题自定义、浏览器行为和全局规则。
-- [**数据管理与备份**](docs/zh/guides/DATA_SYNC.md) - Chrome 云同步、备份和冲突解决。
+- [**代理节点与 PAC 配置**](ZH-Guide-PROXY_TYPES) - 了解代理服务器、代理组（故障转移）和 PAC 脚本。
+- [**自动策略与路由**](ZH-Guide-AUTO_POLICY) - 如何使用通配符、正则表达式和规则集路由流量。
+- [**临时规则**](ZH-Guide-TEMPORARY_RULES) - 管理会话级规则并将其“转正”为持久规则。
+- [**监控与分析**](ZH-Guide-MONITORING) - 实时请求监控、匹配调试和 IP 标签。
+- [**交互功能**](ZH-Guide-INTERACTIVE) - 使用弹出页面、侧边栏、快速添加和右键菜单。
+- [**扩展配置**](ZH-Guide-EXTENSION_CONFIG) - 主题自定义、浏览器行为和全局规则。
+- [**数据管理与备份**](ZH-Guide-DATA_SYNC) - Chrome 云同步、备份和冲突解决。
 
 ---
 
@@ -33,7 +33,7 @@ Oasis 是一款现代、高性能的浏览器扩展，旨在通过高级路由�
 
 ## 隐私政策
 
-我们非常重视您的隐私。请阅读我们的 [Privacy Policy](docs/PRIVACY.md) 了解我们如何处理您的数据。
+我们非常重视您的隐私。请阅读我们的 [Privacy Policy](Privacy) 了解我们如何处理您的数据。
 
 ## 项目参考
 

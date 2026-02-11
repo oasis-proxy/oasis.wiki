@@ -6,7 +6,7 @@ This document provides test cases and sample RuleSet URLs for testing the AutoPr
 
 ### 1. Basic AutoProxy Format
 
-**File**: `test-ruleset-basic.txt`
+**File**: `Dev-Test-Rulesets-basic.txt`
 
 ```
 [AutoProxy 0.2.9]
@@ -40,7 +40,7 @@ This document provides test cases and sample RuleSet URLs for testing the AutoPr
 
 ### 2. Mixed Rule Types
 
-**File**: `test-ruleset-mixed.txt`
+**File**: `Dev-Test-Rulesets-mixed.txt`
 
 ```
 [AutoProxy 0.2.9]
@@ -79,7 +79,7 @@ tracker
 
 ### 3. Base64 Encoded (gfwlist format)
 
-**File**: `test-ruleset-base64.txt`
+**File**: `Dev-Test-Rulesets-base64.txt`
 
 ```
 W0F1dG9Qcm94eSAwLjIuOV0KISBUaXRsZTogQmFzZTY0IFRlc3QgUnVsZVNldAohIExhc3QgTW9kaWZpZWQ6IDIwMjYtMDEtMzAKCnx8Z29vZ2xlLmNvbQp8fGZhY2Vib29rLmNvbQp8fHR3aXR0ZXIuY29tCnx8eW91dHViZS5jb20=
@@ -108,7 +108,7 @@ W0F1dG9Qcm94eSAwLjIuOV0KISBUaXRsZTogQmFzZTY0IFRlc3QgUnVsZVNldAohIExhc3QgTW9kaWZp
 
 ### 4. Whitelist Rules (Currently Skipped)
 
-**File**: `test-ruleset-whitelist.txt`
+**File**: `Dev-Test-Rulesets-whitelist.txt`
 
 ```
 [AutoProxy 0.2.9]
@@ -133,7 +133,7 @@ W0F1dG9Qcm94eSAwLjIuOV0KISBUaXRsZTogQmFzZTY0IFRlc3QgUnVsZVNldAohIExhc3QgTW9kaWZp
 
 ### 5. Comments and Empty Lines
 
-**File**: `test-ruleset-comments.txt`
+**File**: `Dev-Test-Rulesets-comments.txt`
 
 ```
 [AutoProxy 0.2.9]
@@ -163,7 +163,7 @@ W0F1dG9Qcm94eSAwLjIuOV0KISBUaXRsZTogQmFzZTY0IFRlc3QgUnVsZVNldAohIExhc3QgTW9kaWZp
 
 ### 6. Large RuleSet (Performance Test)
 
-**File**: `test-ruleset-large.txt`
+**File**: `Dev-Test-Rulesets-large.txt`
 
 Contains 1000+ rules for performance testing.
 

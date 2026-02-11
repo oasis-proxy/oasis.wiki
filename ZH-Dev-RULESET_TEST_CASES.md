@@ -6,7 +6,7 @@
 
 ### 1. 基础 AutoProxy 格式
 
-**文件**: `test-ruleset-basic.txt`
+**文件**: `Dev-Test-Rulesets-basic.txt`
 
 ```
 [AutoProxy 0.2.9]
@@ -40,7 +40,7 @@
 
 ### 2. 混合规则类型
 
-**文件**: `test-ruleset-mixed.txt`
+**文件**: `Dev-Test-Rulesets-mixed.txt`
 
 ```
 [AutoProxy 0.2.9]
@@ -79,7 +79,7 @@ tracker
 
 ### 3. Base64 编码 (gfwlist 格式)
 
-**文件**: `test-ruleset-base64.txt`
+**文件**: `Dev-Test-Rulesets-base64.txt`
 
 ```
 W0F1dG9Qcm94eSAwLjIuOV0KISBUaXRsZTogQmFzZTY0IFRlc3QgUnVsZVNldAohIExhc3QgTW9kaWZpZWQ6IDIwMjYtMDEtMzAKCnx8Z29vZ2xlLmNvbQp8fGZhY2Vib29rLmNvbQp8fHR3aXR0ZXIuY29tCnx8eW91dHViZS5jb20=
@@ -108,7 +108,7 @@ W0F1dG9Qcm94eSAwLjIuOV0KISBUaXRsZTogQmFzZTY0IFRlc3QgUnVsZVNldAohIExhc3QgTW9kaWZp
 
 ### 4. 白名单规则 (当前跳过)
 
-**文件**: `test-ruleset-whitelist.txt`
+**文件**: `Dev-Test-Rulesets-whitelist.txt`
 
 ```
 [AutoProxy 0.2.9]
@@ -133,7 +133,7 @@ W0F1dG9Qcm94eSAwLjIuOV0KISBUaXRsZTogQmFzZTY0IFRlc3QgUnVsZVNldAohIExhc3QgTW9kaWZp
 
 ### 5. 注释和空行
 
-**文件**: `test-ruleset-comments.txt`
+**文件**: `Dev-Test-Rulesets-comments.txt`
 
 ```
 [AutoProxy 0.2.9]
@@ -163,7 +163,7 @@ W0F1dG9Qcm94eSAwLjIuOV0KISBUaXRsZTogQmFzZTY0IFRlc3QgUnVsZVNldAohIExhc3QgTW9kaWZp
 
 ### 6. 大型规则集 (性能测试)
 
-**文件**: `test-ruleset-large.txt`
+**文件**: `Dev-Test-Rulesets-large.txt`
 
 包含 1000+ 条规则，用于性能测试。
 

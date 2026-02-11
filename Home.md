@@ -10,13 +10,13 @@ Oasis is a modern, high-performance browser extension designed to give you compl
 
 Explore the features and configuration options of Oasis through our comprehensive guides:
 
-- [**Proxy Node & PAC Configuration**](docs/guides/PROXY_TYPES.md) - Learn about Proxy Hosts, Groups (Failover), and PAC scripts.
-- [**Auto Policy & Routing**](docs/guides/AUTO_POLICY.md) - How to use Wildcards, Regex, and RuleSets to route traffic.
-- [**Temporary Rules**](docs/guides/TEMPORARY_RULES.md) - Managing session-based rules and promoting them to permanent ones.
-- [**Monitoring & Analytics**](docs/guides/MONITORING.md) - Real-time request monitoring, match debugging, and IP Tags.
-- [**Interactive Features**](docs/guides/INTERACTIVE.md) - Using the Popup, Sidepanel, Quick Add, and Context Menus.
-- [**Extension Configuration**](docs/guides/EXTENSION_CONFIG.md) - Theme customization, browser behavior, and global rules.
-- [**Data Management & Sync**](docs/guides/DATA_SYNC.md) - Chrome Cloud Sync, backups, and conflict resolution.
+- [**Proxy Node & PAC Configuration**](Guide-PROXY_TYPES) - Learn about Proxy Hosts, Groups (Failover), and PAC scripts.
+- [**Auto Policy & Routing**](Guide-AUTO_POLICY) - How to use Wildcards, Regex, and RuleSets to route traffic.
+- [**Temporary Rules**](Guide-TEMPORARY_RULES) - Managing session-based rules and promoting them to permanent ones.
+- [**Monitoring & Analytics**](Guide-MONITORING) - Real-time request monitoring, match debugging, and IP Tags.
+- [**Interactive Features**](Guide-INTERACTIVE) - Using the Popup, Sidepanel, Quick Add, and Context Menus.
+- [**Extension Configuration**](Guide-EXTENSION_CONFIG) - Theme customization, browser behavior, and global rules.
+- [**Data Management & Sync**](Guide-DATA_SYNC) - Chrome Cloud Sync, backups, and conflict resolution.
 
 ---
 
@@ -33,7 +33,7 @@ Explore the features and configuration options of Oasis through our comprehensiv
 
 ## Privacy Policy
 
-We value your privacy. Please read our [Privacy Policy](docs/PRIVACY.md) for details on how we handle your data.
+We value your privacy. Please read our [Privacy Policy](Privacy) for details on how we handle your data.
 
 ## Project Reference
 
