@@ -96,6 +96,6 @@
 
 ## 技术参考
 
-- [自动策略配置](AUTO_POLICY.md)
-- [请求监控页面](MONITORING.md)
-- [扩展配置](EXTENSION_CONFIG.md)
+- [自动策略配置](ZH-Guide-AUTO_POLICY)
+- [请求监控页面](ZH-Guide-MONITORING)
+- [扩展配置](ZH-Guide-EXTENSION_CONFIG)

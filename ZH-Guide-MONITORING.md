@@ -49,11 +49,11 @@ Oasis 提供了网络流量的透明展示，详细显示被代理或直接连�
 - **活动跟踪**: 列出活动标签页请求的所有域名及实际请求的 IP 地址。(以域名去重合并)
 - **协议警告**: 指示站点请求报错信息。
 
-_注：实时追踪功能可在 [扩展配置](EXTENSION_CONFIG.md) 中开启。_
+_注：实时追踪功能可在 [扩展配置](ZH-Guide-EXTENSION_CONFIG) 中开启。_
 
 ---
 
 ## 技术参考
 
-- [交互功能](INTERACTIVE.md)
-- [扩展配置](EXTENSION_CONFIG.md)
+- [交互功能](ZH-Guide-INTERACTIVE)
+- [扩展配置](ZH-Guide-EXTENSION_CONFIG)

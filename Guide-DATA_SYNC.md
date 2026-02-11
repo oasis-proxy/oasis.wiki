@@ -41,6 +41,6 @@ JSON-based import and export tools are available for manual migrations and offli
 
 ## Technical Reference
 
-- [Proxy Node Configuration](PROXY_TYPES.md)
-- [Auto Policy Routing](AUTO_POLICY.md)
-- [Extension Configuration](EXTENSION_CONFIG.md)
+- [Proxy Node Configuration](Guide-PROXY_TYPES)
+- [Auto Policy Routing](Guide-AUTO_POLICY)
+- [Extension Configuration](Guide-EXTENSION_CONFIG)

@@ -96,6 +96,6 @@ Oasis implements strict navigation protection on the detail editing pages for Pr
 
 ## Technical Reference
 
-- [Auto Policy Configuration](AUTO_POLICY.md)
-- [Request Monitoring](MONITORING.md)
-- [Extension Configuration](EXTENSION_CONFIG.md)
+- [Auto Policy Configuration](Guide-AUTO_POLICY)
+- [Request Monitoring](Guide-MONITORING)
+- [Extension Configuration](Guide-EXTENSION_CONFIG)

@@ -44,7 +44,7 @@ The Quick Add console facilitates the inclusion of new rules into policies durin
 ### Destination Options
 
 - **Current Policy**: Permanent rule addition to the active Auto Policy.
-- **Session Rules (Temporary)**: Rule addition for the current browsing session only. See the [Temporary Rules Guide](TEMPORARY_RULES.md).
+- **Session Rules (Temporary)**: Rule addition for the current browsing session only. See the [Temporary Rules Guide](Guide-TEMPORARY_RULES).
 
 ---
 
@@ -69,5 +69,5 @@ The extension icon provides immediate feedback regarding the active proxy state.
 
 ## Technical Reference
 
-- [Data Management](DATA_SYNC.md)
-- [Extension Configuration](EXTENSION_CONFIG.md)
+- [Data Management](Guide-DATA_SYNC)
+- [Extension Configuration](Guide-EXTENSION_CONFIG)

@@ -57,7 +57,7 @@ Oasis 支持四种主要的规则类型：
 规则按从上到下的顺序进行评估，并遵循全局优先级权重（参考配置项：`通用配置` -> `优先级`）：
 
 1. **拒绝规则 (Reject Rules)**: 最先被评估。匹配请求将被立即阻止并重定向。
-2. **临时规则 (Temporary Rules)**: 通过“快速添加”生成的仅限当前会话的规则。详见 [临时规则指南](TEMPORARY_RULES.md)。
+2. **临时规则 (Temporary Rules)**: 通过“快速添加”生成的仅限当前会话的规则。详见 [临时规则指南](ZH-Guide-TEMPORARY_RULES)。
 3. **正常规则 (Normal Rules)**: 策略内的持久规则，支持通过拖拽调整优先级。
 4. **默认策略 (Default Strategy)**: 在没有匹配规则时应用的兜底设置。
 
@@ -75,6 +75,6 @@ Oasis 支持四种主要的规则类型：
 
 ## 技术参考
 
-- [代理节点配置](PROXY_TYPES.md)
-- [请求监控](MONITORING.md)
-- [扩展配置](EXTENSION_CONFIG.md)
+- [代理节点配置](ZH-Guide-PROXY_TYPES)
+- [请求监控](ZH-Guide-MONITORING)
+- [扩展配置](ZH-Guide-EXTENSION_CONFIG)

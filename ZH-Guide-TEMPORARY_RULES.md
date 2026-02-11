@@ -56,5 +56,5 @@ Oasis 采用了严格的页面切换保护机制：
 
 ## 相关指南
 
-- [自动策略 (Auto Policy)](AUTO_POLICY.md)
-- [交互界面说明 (Popup & Sidepanel)](INTERACTIVE.md)
+- [自动策略 (Auto Policy)](ZH-Guide-AUTO_POLICY)
+- [交互界面说明 (Popup & Sidepanel)](ZH-Guide-INTERACTIVE)

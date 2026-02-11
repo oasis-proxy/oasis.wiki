@@ -44,7 +44,7 @@ Quick Add 控制台支持在活动浏览会话期间向策略中添加新规则�
 ### 目标选项
 
 - **当前策略**: 将规则永久添加到活动的自动策略中。
-- **会话规则 (临时)**: 仅针对当前浏览会话添加 [临时规则](TEMPORARY_RULES.md)。
+- **会话规则 (临时)**: 仅针对当前浏览会话添加 [临时规则](ZH-Guide-TEMPORARY_RULES)。
 
 ---
 
@@ -69,5 +69,5 @@ Oasis 集成到浏览器的右击菜单中，以加速交互。
 
 ## 技术参考
 
-- [数据管理](DATA_SYNC.md)
-- [扩展配置](EXTENSION_CONFIG.md)
+- [数据管理](ZH-Guide-DATA_SYNC)
+- [扩展配置](ZH-Guide-EXTENSION_CONFIG)

@@ -49,11 +49,11 @@ The **Popup** provides a "Mini Monitor" for rapid status checks without page nav
 - **Active Tracking**: Lists all domains and actual request IP addresses for the active tab (merged and deduplicated by domain).
 - **Error Alerts**: Indicators for site request error messages.
 
-_Note: Real-time tracking can be enabled in [Extension Configuration](EXTENSION_CONFIG.md)._
+_Note: Real-time tracking can be enabled in [Extension Configuration](Guide-EXTENSION_CONFIG)._
 
 ---
 
 ## Technical Reference
 
-- [Interactive Features](INTERACTIVE.md)
-- [Extension Configuration](EXTENSION_CONFIG.md)
+- [Interactive Features](Guide-INTERACTIVE)
+- [Extension Configuration](Guide-EXTENSION_CONFIG)

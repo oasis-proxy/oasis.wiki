@@ -41,6 +41,6 @@ Oasis 利用 Chrome 原生云基础设施进行安全、便携且同步的配置
 
 ## 技术参考
 
-- [代理节点配置](PROXY_TYPES.md)
-- [自动策略路由](AUTO_POLICY.md)
-- [扩展配置](EXTENSION_CONFIG.md)
+- [代理节点配置](ZH-Guide-PROXY_TYPES)
+- [自动策略路由](ZH-Guide-AUTO_POLICY)
+- [扩展配置](ZH-Guide-EXTENSION_CONFIG)

@@ -57,7 +57,7 @@ Oasis supports four primary rule types:
 Rules are evaluated from top to bottom, following global priority weighting (reference: `General Settings` -> `Priority`):
 
 1. **Reject Rules**: Evaluated first. Matching requests are blocked immediately and redirected.
-2. **Temporary Rules**: Session-only rules generated via Quick Add. See the [Temporary Rules Guide](TEMPORARY_RULES.md).
+2. **Temporary Rules**: Session-only rules generated via Quick Add. See the [Temporary Rules Guide](Guide-TEMPORARY_RULES).
 3. **Normal Rules**: Persistent rules within the policy; supports drag-and-drop reordering for custom priority.
 4. **Default Strategy**: A fallback setting applied when no rules match.
 
@@ -75,6 +75,6 @@ The Auto Policy detail page implements a strict page-switching protection mechan
 
 ## Technical Reference
 
-- [Proxy Node Configuration](PROXY_TYPES.md)
-- [Request Monitor](MONITORING.md)
-- [Extension Configuration](EXTENSION_CONFIG.md)
+- [Proxy Node Configuration](Guide-PROXY_TYPES)
+- [Request Monitor](Guide-MONITORING)
+- [Extension Configuration](Guide-EXTENSION_CONFIG)

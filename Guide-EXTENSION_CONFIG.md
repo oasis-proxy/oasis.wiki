@@ -14,7 +14,7 @@ Oasis features a modern, responsive interface with several appearance options.
 
 ### Context Menu
 
-- **Show Context Menu**: Toggle to enable or disable Oasis-specific items in the browser's right-click menu. (Reference: [Interactive Features](INTERACTIVE.md))
+- **Show Context Menu**: Toggle to enable or disable Oasis-specific items in the browser's right-click menu. (Reference: [Interactive Features](Guide-INTERACTIVE))
 
 ---
 
@@ -29,7 +29,7 @@ Manage the interaction logic between Oasis and browser tabs or network requests.
 
 ### Connection Monitoring
 
-- **Enable Monitoring**: Real-time tracking of domains, IPs, and connection durations for network requests. (Reference: [Monitoring & Analytics](MONITORING.md))
+- **Enable Monitoring**: Real-time tracking of domains, IPs, and connection durations for network requests. (Reference: [Monitoring & Analytics](Guide-MONITORING))
 
 ### IP Tags
 
@@ -68,5 +68,5 @@ Automated management of remote resources ensures data remains current.
 
 ## Technical Reference
 
-- [Data Management](DATA_SYNC.md)
-- [Proxy Types](PROXY_TYPES.md)
+- [Data Management](Guide-DATA_SYNC)
+- [Proxy Types](Guide-PROXY_TYPES)

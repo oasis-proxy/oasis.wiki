@@ -56,5 +56,5 @@ Oasis implements a strict page-switching protection mechanism:
 
 ## Related Guides
 
-- [Auto Policy (Rule-Based Routing)](AUTO_POLICY.md)
-- [Interface Overview (Popup & Sidepanel)](INTERACTIVE.md)
+- [Auto Policy (Rule-Based Routing)](Guide-AUTO_POLICY)
+- [Interface Overview (Popup & Sidepanel)](Guide-INTERACTIVE)
