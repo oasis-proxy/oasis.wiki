@@ -13,10 +13,6 @@ All notable changes to Oasis Proxy will be documented in this file.
 - **Automated Updates**: Implemented self-hosted Chrome Extension update mechanism (`dist.xml`).
 - **Policy Merging**: Enhanced system to handle conflicts and merge smart rules effectively.
 
-### Learn More
-
-- To see how the new rule systems interact with each other, check out the [Temporary Rules Usercase](Usercase-TEMPORARY_RULES).
-
 ---
 
 ## [v2.0.0] - 2026-02-15
@@ -25,8 +21,3 @@ All notable changes to Oasis Proxy will be documented in this file.
 
 - **Smart Rules**: Introduction of the core Auto Policy features with domain and pattern matching.
 - **Quick Add / Temporary Rules**: Quickly add temporary overrides directly from the extension popup.
-
-### Learn More
-
-- [Smart Routing Usercase](Usercase-SMART_ROUTING)
-- [Temporary Rules Usercase](Usercase-TEMPORARY_RULES)
