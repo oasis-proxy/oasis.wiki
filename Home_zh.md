@@ -17,6 +17,7 @@ Oasis 是一款现代、高性能的浏览器扩展，旨在通过高级路由�
 - [**交互功能**](ZH-Guide-INTERACTIVE) - 使用弹出页面、侧边栏、快速添加和右键菜单。
 - [**扩展配置**](ZH-Guide-EXTENSION_CONFIG) - 主题自定义、浏览器行为和全局规则。
 - [**数据管理与备份**](ZH-Guide-DATA_SYNC) - Chrome 云同步、备份和冲突解决。
+- [**更新日志**](ZH-Changelog) - 查看最近的更新和功能添加。
 
 ---
 

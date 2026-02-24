@@ -6,6 +6,8 @@
 
 单一服务器节点是 Oasis 的基本构建块。
 
+![代理服务器](./images/Options-host-create.png)
+
 ### 连接详情
 
 - **协议**: 支持 `HTTP`、`HTTPS`、`SOCKS4` 和 `SOCKS5`。
@@ -34,13 +36,17 @@
 
 - **重命名与克隆**: 支持复制现有节点以进行少量参数修改。
 - **颜色图标**: 可为节点分配自定义颜色，以便在监控和弹出页面 UI 中进行即时识别。
+  ![颜色图标](./images/Options-color.png)
 - **弹出页面控制**: 通过“在弹出页面显示”开关，可快速访问常用节点并隐藏其他节点。
+  ![弹出页面控制](./images/Popup-proxy-shown.png)
 
 ---
 
 ## 2. 代理组 (多个代理服务器的fallback集合)
 
 代理组支持将多个代理服务器分组到一个定义了优先级的fallback集合中。
+
+![代理组](./images/Options-hostgroup-create.png)
 
 ### 故障转移链管理
 

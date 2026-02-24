@@ -17,6 +17,8 @@
     - **导出 PAC**: 将当前策略导出为静态脚本。
     - **合并策略 (Merge Policy)**: 点击标题栏菜单中的“合并策略”图标，可以将另一个策略的所有规则导入当前策略（支持忽略重复或覆盖冲突）。
 
+![更多操作](./images/Options-policy-moreactions.png)
+
 ---
 
 ## 2. 规则类型与匹配模式
@@ -33,6 +35,8 @@ Oasis 支持四种主要的规则类型：
 - **IP 与 CIDR**: 根据目标 IP 或网络范围（例如：`192.168.1.0/24`）进行匹配。
 - **规则集订阅 (RuleSet Subscriptions)**: 支持使用包含自动下载和解析功能的外部规则列表（如 GFWList）。规则集内容格式需符合 **AutoProxy** 规范。
 
+![规则输入提示](./images/Options-policy-input-hint.png)
+
 ---
 
 ## 3. 高级规则操作
@@ -43,11 +47,17 @@ Oasis 支持四种主要的规则类型：
 - **添加规则集**: 在添加新规则行后，将“规则类型 (Rule Type)”下拉菜单切换为 **Rule Set**，并填入订阅订阅 URL。
 - **添加分隔符**: 在规则行的操作栏点击“文件夹/收纳”图标，用于在列表中插入可编辑的分类标题。
 
+![创建策略](./images/Options-policy-create.png)
+
 ### 批量操作
 
 - **批量替换代理 (Batch Replace Proxy)**: 点击卡片顶部的 **“列表/检查”** 图标。此功能允许将当前策略中所有使用特定代理的规则批量替换为另一个代理。
+  ![批量替换代理](./images/Options-policy-batchreplacehost.png)
 - **AutoProxy 预览**: 提供对源规则（通配符、正则表达式类型）的实时 AutoProxy 预览以及复制功能。
+  ![AutoProxy 预览](./images/Options-policy-autoproxy.png)
 - **规则合并 (Smart Merge)**: 提供对精确匹配域名规则的合并功能，支持对多个根域名相同的子域名做通配符自动合并，并替换原规则。简化规则数量。
+  ![规则合并](./images/Options-policy-mergerules.png)
+  ![规则后缀](./images/Options-policy-mergesuffix.png)
 
 ### 策略合并 (Smart Merge)
 

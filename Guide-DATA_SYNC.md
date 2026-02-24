@@ -6,6 +6,8 @@ Oasis utilizes Chrome's native cloud infrastructure for secure, portable, and sy
 
 **Chrome Sync Storage** is used for the automated synchronization of settings, including profiles, policies, and global configurations across devices.
 
+![Data Sync](./images/Options-dataSync-enable.png)
+
 ### Conflict Resolution
 
 > [!IMPORTANT]
@@ -14,6 +16,8 @@ Oasis utilizes Chrome's native cloud infrastructure for secure, portable, and sy
 - **Pull from Cloud**: Overwrites local settings with the cloud version.
 - **Push to Cloud**: Overwrites the cloud version with current local settings.
 - **Compare**: Provides a breakdown of modification timestamps, rule counts, and profile counts to assist in selection.
+
+![Data Sync](./images/Options-dataSync-conflict.png)
 
 ---
 

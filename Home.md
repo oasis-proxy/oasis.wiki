@@ -17,6 +17,7 @@ Explore the features and configuration options of Oasis through our comprehensiv
 - [**Interactive Features**](Guide-INTERACTIVE) - Using the Popup, Sidepanel, Quick Add, and Context Menus.
 - [**Extension Configuration**](Guide-EXTENSION_CONFIG) - Theme customization, browser behavior, and global rules.
 - [**Data Management & Sync**](Guide-DATA_SYNC) - Chrome Cloud Sync, backups, and conflict resolution.
+- [**Changelog**](Changelog) - View recent updates and feature additions.
 
 ---
 

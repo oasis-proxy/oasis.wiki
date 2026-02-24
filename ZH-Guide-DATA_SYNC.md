@@ -6,6 +6,8 @@ Oasis 利用 Chrome 原生云基础设施进行安全、便携且同步的配置
 
 **Chrome Sync Storage** 用于跨设备的设置自动同步，涵盖配置文件、策略和全局配置。
 
+![数据同步](./images/Options-dataSync-enable.png)
+
 ### 冲突解决
 
 > [!IMPORTANT]
@@ -14,6 +16,8 @@ Oasis 利用 Chrome 原生云基础设施进行安全、便携且同步的配置
 - **从云端拉取 (Pull from Cloud)**: 使用云端版本覆盖本地设置。
 - **推送到云端 (Push to Cloud)**: 使用当前本地设置覆盖云端版本。
 - **比较 (Compare)**: 提供修改时间戳、规则数量和配置文件数量的详细对比，辅助决策。
+
+![数据同步](./images/Options-dataSync-conflict.png)
 
 ---
 

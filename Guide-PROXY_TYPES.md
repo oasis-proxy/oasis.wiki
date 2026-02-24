@@ -6,6 +6,8 @@ This guide provides a detailed overview of the different proxy types available i
 
 A Proxy Host represents a single server node, serving as the basic building block of Oasis.
 
+![Proxy Host](./images/Options-host-create.png)
+
 ### Connection Details
 
 - **Protocol**: Support for `HTTP`, `HTTPS`, `SOCKS4`, and `SOCKS5`.
@@ -34,13 +36,17 @@ A Proxy Host represents a single server node, serving as the basic building bloc
 
 - **Rename & Clone**: Functionality to duplicate an existing node for minor modifications.
 - **Color Icons**: Custom colors can be assigned to nodes for immediate recognition in the Monitor and Popup UI.
+  ![Color Icon](./images/Options-color.png)
 - **Popup Control**: The "Show in Popup" toggle enables quick access to frequently used nodes while concealing others.
+  ![Popup Control](./images/Popup-proxy-shown.png)
 
 ---
 
 ## 2. Proxy Group (Fallback Collection)
 
 Proxy Groups facilitate the grouping of multiple Proxy Hosts into a prioritized fallback collection.
+
+![Proxy Group](./images/Options-hostgroup-create.png)
 
 ### Failover Chain Management
 

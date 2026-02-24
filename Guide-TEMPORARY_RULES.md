@@ -22,6 +22,8 @@ Temporary rules are primarily generated via the **"Quick Add"** workflow:
 
 The selected domains will apply the chosen proxy immediately and appear in the "Temporary Rules" sidebar list.
 
+![Temporary Rules](./images/Sidepanel-infor-quickadd.png)
+
 ---
 
 ## 3. Management & Promotion
@@ -34,6 +36,8 @@ Access the management interface by clicking **"Temporary Rules"** in the sidebar
 - **Merge Rules (Smart Merge)**: Click the **"Merge"** icon at the top of the card. This triggers the Smart Merge engine to deduplicate rules and contract wildcards (e.g., merging subdomains into a root domain pattern) before persisting them.
 - **Delete**: Click the "Trash" icon to remove a single temporary rule.
 - **Clear All**: Click the "Trash" icon at the top of the card to wipe all session rules at once.
+
+![Temporary Rules](./images/Options-temp.png)
 
 ---
 

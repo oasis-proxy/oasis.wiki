@@ -39,6 +39,9 @@ Manage the interaction logic between Oasis and browser tabs or network requests.
 - Custom labels (e.g., "Main API", "CDN Node 1") can be configured for any IP address.
 - Labels are visible in the full Monitor and Mini-view (Popup) for rapid server identification.
 
+![IP Tags](./images/Options-iptags.png)
+![IP Tags](./images/Popup-monitor-iptags.png)
+
 ### Reject Address Configuration
 
 - Requests blocked by "Reject" rules or policies are intercepted internally; the server will not receive these requests. (Implementation: Redirecting requests to a port where no proxy service exists).

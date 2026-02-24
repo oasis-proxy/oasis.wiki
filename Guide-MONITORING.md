@@ -35,10 +35,14 @@ The monitor is more than just an analysis tool—it is an engine for efficient c
 2. Click the **Add Tab Domains** icon at the top of the request list.
 3. Oasis will automatically extract and deduplicate all unique domains requested by that tab.
 
+![Monitor Information](./images/Monitor-infor.png)
+
 ### Smart Merging
 
 > [!TIP]
 > Batch addition leverages the Oasis "Smart Merge" engine, which automatically suggests grouping multiple subdomains into wildcard patterns (e.g., merging `a.com` and `b.a.com` into `*.a.com`) to keep your policy rules concise.
+
+![Monitor Merge](./images/Monitor-merge.png)
 
 ---
 

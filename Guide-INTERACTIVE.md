@@ -9,6 +9,8 @@ Immediate access to proxy settings is available through the extension icon (Popu
 - **One-click Profile Switching**: Options for toggling between Direct, System, Proxy Hosts, PACs, and Auto Policies.
 - **Fast Navigation**: Shortcuts to the Settings page, Request Monitor, and Quick Add console.
 
+![Popup Options Icon](./images/Popup-options-icon.png)
+
 ---
 
 ## 2. Dynamic Sidepanel (Download Management)
@@ -24,11 +26,15 @@ The Sidepanel provides a specialized interface for managing browser downloads.
 - **Dynamic Rule Addition**: Use the "Add Rule" icon next to any download item to instantly delegate its domain to a proxy via Quick Add.
 - **Actionable Retries**: After adding a rule, use the **Re-download** button to restart the task with the new proxy settings applied.
 
+![Quick Add](./images/Sidepanel-infor-quickadd.png)
+
 ### Additional Actions
 
 - **Show in Folder**: Direct access to the local file location.
 - **Copy Link**: Extract the original download URL for external use.
 - **Search & Filter**: Rapidly locate specific tasks by filename or domain.
+
+![Sidepanel Info](./images/Sidepanel-infor.png)
 
 ---
 
@@ -64,6 +70,8 @@ The extension icon provides immediate feedback regarding the active proxy state.
 - **Badge Text**: Displays a short identifier for the active profile (e.g., "AUTO", "HK1", "DIR").
 - **Badge Color**: Matched to the custom color assigned to the profile in settings.
 - **Visual Feedback**: Dynamic icon color changes occur during profile shifts or traffic routing.
+
+![Color](./images/Options-color.png)
 
 ---
 

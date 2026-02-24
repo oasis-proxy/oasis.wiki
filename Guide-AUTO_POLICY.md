@@ -17,6 +17,8 @@ Auto Policies constitute the core of the Oasis routing engine, allowing the defi
     - **Export PAC**: Export the current policy as a static script.
     - **Merge Policy**: Import rules from another policy into the current one (supports conflict resolution via "Ignore" or "Overwrite").
 
+![More Actions](./images/Options-policy-moreactions.png)
+
 ---
 
 ## 2. Rule Types & Matching Patterns
@@ -33,6 +35,8 @@ Oasis supports four primary rule types:
 - **IP & CIDR**: Matching based on destination IP or network ranges (e.g., `192.168.1.0/24`).
 - **RuleSet Subscriptions**: Support for external rule lists (e.g., GFWList) with automated downloading and parsing. RuleSet content must follow the **AutoProxy** specification.
 
+![Rule Input Hint](./images/Options-policy-input-hint.png)
+
 ---
 
 ## 3. Advanced Rule Operations
@@ -43,11 +47,17 @@ Oasis supports four primary rule types:
 - **Add RuleSet**: After adding a new rule row, switch the "Rule Type" dropdown to **Rule Set** and enter the subscription URL.
 - **Add Divider**: Click the "Folder/Storage" icon in the action column of any rule row to insert an editable category header into the list.
 
+![Create Policy](./images/Options-policy-create.png)
+
 ### Batch Operations
 
 - **Batch Replace Proxy**: Click the **"List/Check"** icon at the top of the card. This feature allows replacing all instances of a specific proxy with another within the current policy.
+  ![Batch Replace Proxy](./images/Options-policy-batchreplacehost.png)
 - **AutoProxy Preview**: Provides real-time AutoProxy preview and copy functionality for source rules (Wildcard and Regex types).
+  ![AutoProxy Preview](./images/Options-policy-autoproxy.png)
 - **Rule Merge (Smart Merge)**: Offers consolidation for exact match domain rules. Supports automatically merging subdomains sharing the same root domain into a wildcard rule, replacing the original rules to simplify the rule set.
+  ![Rule Merge](./images/Options-policy-mergerules.png)
+  ![Rule Suffix](./images/Options-policy-mergesuffix.png)
 
 ### Policy Merge (Smart Merge)
 
