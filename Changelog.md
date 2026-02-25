@@ -4,6 +4,20 @@
 
 All notable changes to Oasis Proxy will be documented in this file.
 
+## [v2.0.4] - 2026-02-26
+
+### Core Features
+
+- **Sync Conflict Resolution**: Introduced a robust optimistic locking mechanism (`lastSyncedVersion`) to prevent data loss during multi-device synchronization. The system now detects when cloud data is newer than the local baseline and halts automatic uploads to prevent overwriting cloud changes.
+- **Conflict Management UI**: Added a dedicated "Sync Conflict Modal" in the Data Sync settings, empowering users to manually resolve conflicts by either forcefully overwriting the cloud or pulling the latest cloud data to the local device.
+
+### Bug Fixes
+
+- **Migration Safety**: Added backward-compatible initialization logic to silently adapt older client versions to the new sync conflict detection system without triggering false positive conflicts.
+- **Sync State Integrity**: Refined the local data reset process to fully scrub ghost synchronizations states, and ensured all background sync errors correctly bubble up to update the UI status immediately.
+
+---
+
 ## [v2.0.3] - 2026-02-25
 
 ### Core Features
