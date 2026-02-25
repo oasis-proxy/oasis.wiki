@@ -4,6 +4,20 @@
 
 All notable changes to Oasis Proxy will be documented in this file.
 
+## [v2.0.3] - 2026-02-25
+
+### Core Features
+
+- **Cloud Data Sync**: Implemented automatic cloud data synchronization on startup and real-time syncing when cloud storage data changes.
+- **Auto Policy Quick Add Restrictions**: The quick add functionality is now restricted to Auto Policy users, with localized error messaging tailored to the configuration.
+- **Enhanced Monitor Display**: Refined the display logic for the monitor icon and quick tab; they now evaluate data availability and specific protocol support independently.
+
+### Refactoring & Architecture
+
+- **UI Modularity**: Extracted the policy rule listing and management logic into a new dedicated `PolicyRuleList` component, streamlining related localization strings and logic.
+
+---
+
 ## [v2.0.2] - 2026-02-25
 
 ### Core Features
