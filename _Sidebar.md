@@ -9,6 +9,7 @@
 - [Monitoring & Analytics](Guide-MONITORING)
 - [Proxy Node & PAC Configuration](Guide-PROXY_TYPES)
 - [Temporary Rules](Guide-TEMPORARY_RULES)
+- [Policy Assistant](Guide-Policy-Assistant)
 
 ## Technical
 
@@ -43,6 +44,7 @@
 - [监控与分析](ZH-Guide-MONITORING)
 - [代理节点与 PAC 配置](ZH-Guide-PROXY_TYPES)
 - [临时规则](ZH-Guide-TEMPORARY_RULES)
+- [策略助手](ZH-Guide-Policy-Assistant)
 
 ## 技术文档
 

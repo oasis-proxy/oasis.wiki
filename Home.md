@@ -12,8 +12,9 @@ Explore the features and configuration options of Oasis through our comprehensiv
 
 - [**Proxy Node & PAC Configuration**](Guide-PROXY_TYPES) - Learn about Proxy Hosts, Groups (Failover), and PAC scripts.
 - [**Auto Policy & Routing**](Guide-AUTO_POLICY) - How to use Wildcards, Regex, and RuleSets to route traffic.
-- [**Temporary Rules**](Guide-TEMPORARY_RULES) - Managing session-based rules and promoting them to permanent ones.
-- [**Monitoring & Analytics**](Guide-MONITORING) - Real-time request monitoring, match debugging, and IP Tags.
+- [**Temporary Rules**](Guide-TEMPORARY_RULES) - Manage session-level rules and "promote" them to persistent rules.
+- [**Policy Assistant**](Guide-Policy-Assistant) - Automatically detect and fix connection issues for broken web pages.
+- [**Monitoring & Analytics**](Guide-MONITORING) - Real-time request monitoring, matching debug, and IP tagging.
 - [**Interactive Features**](Guide-INTERACTIVE) - Using the Popup, Sidepanel, Quick Add, and Context Menus.
 - [**Extension Configuration**](Guide-EXTENSION_CONFIG) - Theme customization, browser behavior, and global rules.
 - [**Data Management & Sync**](Guide-DATA_SYNC) - Chrome Cloud Sync, backups, and conflict resolution.

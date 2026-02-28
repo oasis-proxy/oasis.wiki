@@ -4,6 +4,23 @@
 
 All notable changes to Oasis Proxy will be documented in this file.
 
+## [v2.0.5] - 2026-02-28
+
+### Core Features:
+
+- **Automated Debugging**: Introducing the **Policy Assistant** (accessible via the Monitor page). This tool automates the process of adding policies for websites by:
+  - Automatically reloading the tab and capturing failed requests in real-time.
+  - Suggesting and adding wildcard rules to your temporary session to resolve dependency chains.
+  - Iterating through multiple rounds until the page is fully functional.
+
+### Fixes & Optimizations
+
+- **Improved Dirty State Tracking**: Implemented deep object comparison (Deep Equality) for configuration tracking to provide more accurate "unsaved changes" warnings for complex ruleset properties.
+- **Proactive RuleSet Fetching**: Fetching now occurs on input `blur`, "Update" button clicks, or during policy Saving. This ensures rules are fresh without excessive server requests during editing.
+- **Enhanced AutoProxy Validation**: Supports custom headers (e.g., `[AutoProxy 0.2.2]`) and resilient Base64 decoding, ensuring broader compatibility with various rule providers.
+
+---
+
 ## [v2.0.4] - 2026-02-26
 
 ### Core Features

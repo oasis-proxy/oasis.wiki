@@ -13,6 +13,7 @@ Oasis 是一款现代、高性能的浏览器扩展，旨在通过高级路由�
 - [**代理节点与 PAC 配置**](ZH-Guide-PROXY_TYPES) - 了解代理服务器、代理组（故障转移）和 PAC 脚本。
 - [**自动策略与路由**](ZH-Guide-AUTO_POLICY) - 如何使用通配符、正则表达式和规则集路由流量。
 - [**临时规则**](ZH-Guide-TEMPORARY_RULES) - 管理会话级规则并将其“转正”为持久规则。
+- [**策略助手**](ZH-Guide-Policy-Assistant) - 自动调试添加策略规则，解决网页连接访问问题。
 - [**监控与分析**](ZH-Guide-MONITORING) - 实时请求监控、匹配调试和 IP 标签。
 - [**交互功能**](ZH-Guide-INTERACTIVE) - 使用弹出页面、侧边栏、快速添加和右键菜单。
 - [**扩展配置**](ZH-Guide-EXTENSION_CONFIG) - 主题自定义、浏览器行为和全局规则。
