@@ -4,6 +4,15 @@
 
 All notable changes to Oasis Proxy will be documented in this file.
 
+## [v2.0.5.1] - 2026-03-03
+
+### Experience Optimization
+
+- **Proxy Node Protection**: Introduced a more rigorous deletion protection mechanism for proxy nodes. The system now verifies if the current node is referenced by an active Proxy Group or Policy. When deletion is blocked, a notification bubble clearly displays the specific usage contexts.
+- **PAC Engine Upgrades**: Strengthened the processing logic for PAC script generation. It now fully supports precise IP/CIDR block matching, more complex nested proxy group evaluations, and protocol-specific rule overrides.
+
+---
+
 ## [v2.0.5] - 2026-02-28
 
 ### Core Features:
