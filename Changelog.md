@@ -9,7 +9,11 @@ All notable changes to Oasis Proxy will be documented in this file.
 ### Experience Optimization
 
 - **Proxy Node Protection**: Introduced a more rigorous deletion protection mechanism for proxy nodes. The system now verifies if the current node is referenced by an active Proxy Group or Policy. When deletion is blocked, a notification bubble clearly displays the specific usage contexts.
-- **PAC Engine Upgrades**: Strengthened the processing logic for PAC script generation. It now fully supports precise IP/CIDR block matching, more complex nested proxy group evaluations, and protocol-specific rule overrides.
+
+### Bug Fixes
+
+- **Auto Policy Fix**: Resolved an issue where reject rulesets were not taking effect within Auto Policy mode.
+- **Policy Selection**: Fixed an issue where the current policy would be forcefully reset to `direct` during configuration synchronization.
 
 ---
 
