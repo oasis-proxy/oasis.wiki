@@ -84,7 +84,7 @@ graph TD
     I --> J[Generate sync_meta];
 
     J --> K{Check Cloud Version};
-    K -->|Conflict: Cloud > Local| L[Throw SYNC_CONFLICT Error];
+    K -->|"Conflict: Cloud > Local"| L[Throw SYNC_CONFLICT Error];
     K -->|OK| M[Remove Old Chunks from Chrome Sync];
 
     M --> N[Save New Chunks to Chrome Sync];
@@ -126,8 +126,8 @@ graph TD
 
     H --> I{Compare Versions};
     E --> I;
-    I -->|Cloud <= Local| J[End: Already Up To Date];
-    I -->|Cloud > Local or Force| K[Initialize DEFAULT_CONFIG];
+    I -->|"Cloud <= Local"| J[End: Already Up To Date];
+    I -->|"Cloud > Local or Force"| K[Initialize DEFAULT_CONFIG];
 
     K --> L[Merge Cloud Config into DEFAULT];
 
@@ -136,7 +136,7 @@ graph TD
     M --> |Preserve if Exists| N2[local.activeProfileId];
 
     M --> O[Hydrate Config Resources];
-    O --> |Fetch/Restore| P1[RuleSet Contents];
+    O -->|"Fetch/Restore"| P1[RuleSet Contents];
     O --> |Fetch| P2[Remote PAC Scripts];
 
     O --> Q[Save Merged Config to Local Storage];
