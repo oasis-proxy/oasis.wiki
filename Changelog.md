@@ -4,6 +4,18 @@
 
 All notable changes to Oasis Proxy will be documented in this file.
 
+## [v2.0.6] - 2026-03-07
+
+### Enhanced Features
+
+- **Dynamic Update Streaming**: Refactored the internal rule update engine to support real-time progress streaming. The `UpdateStatusModal` now opens immediately upon clicking "Update", showing all targets (PACs and RuleSets) as "Updating". Statuses are dynamically flipped to "OK" or "ERR" as tasks resolve.
+
+### Bug Fixes
+
+- **Persistence Fix**: Resolved an issue where RuleSet update failures could lead to unexpected cache clearing in certain edge cases.
+
+---
+
 ## [v2.0.5.1] - 2026-03-03
 
 ### Experience Optimization
