@@ -4,6 +4,12 @@
 
 All notable changes to Oasis Proxy will be documented in this file.
 
+## [v2.0.6.1] - 2026-05-19
+
+### Bug Fixes
+
+Fixed Non-Standard PAC Proxy Prefix: Corrected the proxy return protocol string prefix for HTTP/HTTPS from HTTP to the standard PROXY (e.g., PROXY 127.0.0.1:8080 instead of HTTP 127.0.0.1:8080). This conforms strictly to standard PAC (Proxy Auto-Config) specifications, ensuring seamless proxy resolution across different browsers, platforms, and strict network environments.
+
 ## [v2.0.6] - 2026-03-07
 
 ### Enhanced Features
