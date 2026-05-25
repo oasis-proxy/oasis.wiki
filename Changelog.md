@@ -4,6 +4,12 @@
 
 All notable changes to Oasis Proxy will be documented in this file.
 
+## [v2.0.6.2] - 2026-05-26
+
+### Bug Fixes
+
+- **Chinese Policy Name Compatibility**: Fixed an issue where Simplified Chinese policy names could cause `chrome.proxy.settings` to reject the generated PAC script because `pacScript.data` only accepts ASCII content.
+
 ## [v2.0.6.1] - 2026-05-19
 
 ### Bug Fixes
