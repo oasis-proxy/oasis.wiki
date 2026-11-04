@@ -4,6 +4,13 @@
 
 All notable changes to Oasis Proxy will be documented in this file.
 
+## [v2.0.7] - 2026-11-04
+
+### Enhancements
+
+- **Tab Strip Context Menu**: Added the quick-add menu to tab strip context menus in Chrome 150 and later.
+- **Public Suffix List Domain Matching**: Use Chrome's `publicSuffix` API to identify registrable domains in AutoFix, rule merge optimization, and quick add. Older Chrome versions continue to use the bundled suffix data.
+
 ## [v2.0.6.2] - 2026-05-26
 
 ### Bug Fixes
